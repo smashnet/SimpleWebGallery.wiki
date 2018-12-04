@@ -1,0 +1,1 @@
+We use this section to do some documentation about the internal structures and events of SWG.
