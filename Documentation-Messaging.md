@@ -1,1 +1,0 @@
-We use messaging via [Redis](https://redis.io/) in order to keep the services informed about relevant events in the system.
